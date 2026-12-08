@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooftop Bars in Charleston SC: Sunset Views, Dressy Lounges and Late Nights | Charleston Bach Days</title>
+  <meta name="description" content="The best rooftop bars in downtown Charleston and the beaches, sorted by the kind of night: dressy cocktails, sunset over the harbor, or DJs after dark.">
+  <link rel="canonical" href="https://charlestonbacheloretteactivities.com/">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@300;400;600&family=Yellowtail&display=swap" rel="stylesheet">
+
+  <style>
+    :root{--bg:#121212;--black:#000;--blue:#4a8fd6;--blue-light:#7db7f0;--pink:#ff1f8f;--yellow:#f8de22;--text:#f1f1f1;--muted:#b9b9b9;}
+    html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:300;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
+    h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;line-height:1.1;}
+    p{margin-bottom:1.1rem;}
+    strong{font-weight:600;color:#fff;}
+    .neon-logo{font-family:'Yellowtail',cursive;line-height:.85;text-decoration:none;display:inline-block;transform:rotate(-6deg);}
+    .neon-logo .top{display:block;color:#ff6fbc;font-size:2.1rem;text-shadow:0 0 4px var(--pink),0 0 12px var(--pink),0 0 22px var(--pink);}
+    .neon-logo .bottom{display:block;color:#a8d4ff;font-size:1.8rem;margin-left:1.2rem;text-shadow:0 0 4px var(--blue),0 0 12px var(--blue),0 0 22px var(--blue);}
+    .neon-logo.lg .top{font-size:3.4rem;}
+    .neon-logo.lg .bottom{font-size:2.9rem;margin-left:2rem;}
+    .topbar{background:var(--black);padding:1.1rem 0;}
+    .topbar .plan-link{color:var(--yellow);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
+    .topbar .plan-link i{margin-right:.45rem;}
+    .mainnav{background:var(--blue);}
+    .mainnav .nav-link{color:#fff;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.92rem;letter-spacing:-.2px;padding:.95rem .7rem !important;}
+    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--pink);}
+    .mainnav .dropdown-menu{background:var(--black);border:1px solid var(--blue);border-radius:0;}
+    .mainnav .dropdown-item{color:#fff;font-size:.95rem;}
+    .mainnav .dropdown-item:hover,.mainnav .dropdown-item.active{background:var(--blue);color:#fff;}
+    .mainnav .navbar-toggler{border-color:rgba(255,255,255,.6);}
+    .mainnav .navbar-toggler-icon{filter:invert(1);}
+    .page-wrap{position:relative;}
+    .shape{position:absolute;pointer-events:none;opacity:.55;z-index:0;}
+    .shape.sq{width:56px;height:56px;border:3px solid #8a4c86;transform:rotate(-8deg);}
+    .shape.ci{width:58px;height:58px;border:3px solid #5b4f8f;border-radius:50%;}
+    @media (max-width:991px){.shape{display:none;}}
+    .crumbs{font-size:.85rem;color:var(--muted);text-align:center;margin-top:1.6rem;}
+    .crumbs a{color:var(--blue-light);text-decoration:none;}
+    .hero h1{color:var(--blue);font-size:clamp(1.9rem,4.6vw,3.3rem);text-align:center;margin:.8rem 0 .6rem;}
+    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--pink);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
+    .hero p{font-size:1.2rem;}
+    main{position:relative;z-index:1;}
+    .content-section{padding-top:2.4rem;}
+    .content-section h2{color:#fff;font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
+    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--yellow);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
+    .time-tag i{margin-right:.4rem;}
+    .content-section h3{color:var(--blue-light);font-size:1.2rem;margin:1.6rem 0 .6rem;}
+    .content-section a,.hero a{color:var(--pink);font-weight:400;text-decoration:none;border-bottom:1px dotted rgba(255,31,143,.6);}
+    .content-section a:hover,.hero a:hover{color:#ff7cc0;border-bottom-style:solid;}
+    .biz{font-weight:600;color:#fff;}
+    .note{font-size:.98rem;color:var(--muted);border-left:3px solid var(--yellow);padding-left:.9rem;margin:1.2rem 0 0;}
+    .photo{margin:1.6rem 0;border:1px solid rgba(74,143,214,.55);box-shadow:0 0 14px rgba(74,143,214,.3);background:var(--black);}
+    .photo.pink{border-color:rgba(255,31,143,.55);box-shadow:0 0 14px rgba(255,31,143,.3);}
+    .photo img{width:100%;height:340px;object-fit:cover;display:block;}
+    .photo figcaption{font-size:.85rem;color:var(--muted);padding:.55rem .9rem;}
+    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.6rem 0;}
+    .photo-pair .photo{margin:0;}
+    .photo-pair .photo img{height:240px;}
+    @media (max-width:575px){.photo img{height:230px;}.photo-pair{grid-template-columns:1fr;}}
+    .cost-table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:1rem;background:var(--black);}
+    .cost-table th{font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:.82rem;letter-spacing:1px;color:var(--yellow);border-bottom:2px solid var(--pink);padding:.7rem .8rem;text-align:left;}
+    .cost-table td{border-bottom:1px solid #2d2d2d;padding:.65rem .8rem;vertical-align:top;}
+    .cost-table td:not(:first-child),.cost-table th:not(:first-child){text-align:right;white-space:nowrap;}
+    .cost-table tr.total td{font-weight:600;color:#fff;border-top:2px solid var(--blue);}
+    .table-wrap{overflow-x:auto;}
+    .sidebar{background:var(--black);border:1px solid #2d2d2d;padding:1.6rem;position:sticky;top:1.2rem;}
+    .sidebar h4{font-size:1.5rem;color:#fff;margin-bottom:1rem;}
+    .side-block{border-top:1px solid #2d2d2d;margin-top:1.4rem;padding-top:1.4rem;font-size:.98rem;}
+    .side-block:first-of-type{border-top:none;margin-top:0;padding-top:0;}
+    .side-block p{margin-bottom:.7rem;}
+    .side-block a{color:var(--blue-light);text-decoration:none;}
+    .side-block a:hover{color:var(--pink);}
+    .side-block a.current{color:var(--pink);}
+    .closing{padding:2.6rem 0 3.5rem;}
+    footer{background:var(--black);padding:3rem 0 0;}
+    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:#fff;margin-bottom:1rem;}
+    footer ul{list-style:none;padding:0;margin:0;}
+    footer li{margin-bottom:.45rem;}
+    footer li a{color:#fff;text-decoration:none;font-weight:300;}
+    footer li a:hover{color:var(--pink);}
+    footer .contact-pink{color:var(--pink);}
+    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:#fff !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
+    .footer-bottom{border-top:1px solid #444;margin-top:2.5rem;padding:.9rem 0;text-align:center;font-size:.98rem;}
+  </style>
+</head>
+<body id="top">
+
+  <!-- Header -->
+  <header>
+    <div class="topbar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a href="../index.html" class="neon-logo" aria-label="Charleston Bachelorette Activities home">
+          <span class="top">Charleston</span>
+          <span class="bottom">Bach Days</span>
+        </a>
+        <a href="../contact.html" class="plan-link"><i class="fa-solid fa-location-dot"></i> Charleston, SC <span class="d-none d-sm-inline ms-3"><i class="fa-solid fa-envelope"></i>Send Us a Tip</span></a>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg mainnav">
+      <div class="container">
+        <button class="navbar-toggler ms-auto my-2" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#mornings">Mornings</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#afternoons">Afternoons</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#sunset">Sunset</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#dinner">Dinner</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#late-night">Late Night</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Planning Guides</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="best-resturants-in-charleston.html">Best Restaurants</a></li>
+                <li><a class="dropdown-item" href="charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
+                <li><a class="dropdown-item" href="folly-beach-trip.html">Folly Beach Trip</a></li>
+                <li><a class="dropdown-item" href="isle-of-palms-trip.html">Isle of Palms Trip</a></li>
+                <li><a class="dropdown-item" href="downtown-charleston-sc-parking.html">Downtown Parking</a></li>
+                <li><a class="dropdown-item" href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
+                <li><a class="dropdown-item" href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
+                <li><a class="dropdown-item" href="charleston-bachelorette-house-rentals.html">Group House Rentals</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-wrap">
+    <span class="shape ci" style="top:650px;right:4%;"></span>
+    <span class="shape sq" style="top:1700px;right:7%;"></span>
+    <span class="shape ci" style="top:2700px;left:2%;"></span>
+
+    <section class="hero">
+      <div class="container">
+        <div class="crumbs"><a href="../index.html">Home</a> &rsaquo; Planning Guides &rsaquo; Rooftop Bars</div>
+        <h1>Charleston Rooftop Bars, Sorted by the Kind of Night</h1>
+        <div class="kicker">Steeples, harbor sunsets and a few dance floors</div>
+        <p>Charleston sits low, so even a fourth-floor deck gets you over the steeples. The rooftops here aren't interchangeable, though. Some are dressy hotel lounges, some are loud and crowded at sunset, and one turns into a club after 10pm. Pick the roof by the mood you want, then plan the rest of the night around it.</p>
+      </div>
+    </section>
+
+    <main class="container">
+      <div class="row g-5">
+        <div class="col-lg-8">
+
+          <section class="content-section" id="dressy">
+            <h2>The Dressy Hotel Rooftops</h2>
+            <div class="time-tag"><i class="fa-solid fa-champagne-glasses"></i>Cocktail dresses welcome</div>
+            <p><a href="https://www.thedewberrycharleston.com/" target="_blank" rel="noopener">Citrus Club at The Dewberry</a> is the highest public view in the city, with a mid-century tropical look and a smart-casual dress code. Hotel guests get priority, so non-guests should arrive early or expect a wait. A few blocks over at Marion Square, <a href="https://www.hotelbennett.com/" target="_blank" rel="noopener">Hotel Bennett</a> has <span class="biz">Fiat Lux</span> on the roof for a polished glass of wine with the steeples, and the pink champagne bar <span class="biz">Camellias</span> downstairs for the group photo first. <span class="biz">Élevé</span> at the Grand Bohemian is the neon-lit, art-forward pick if the crew wants something a little stranger.</p>
+            <figure class="photo">
+              <img src="img/rooftop-cocktails-view.png" alt="Cocktails on a rooftop bar overlooking downtown Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
+              <figcaption>Hotel rooftops do the dressy pre-dinner round best.</figcaption>
+            </figure>
+
+          </section>
+          <section class="content-section" id="sunset">
+            <h2>The Sunset Rooftops</h2>
+            <div class="time-tag"><i class="fa-solid fa-sun"></i>Get there an hour before the sun drops</div>
+            <p><a href="https://www.thevendue.com/" target="_blank" rel="noopener">The Rooftop at The Vendue</a> is the classic. It's multi-level, steps from Waterfront Park, and packed at golden hour with the Cooper River turning colors behind it. Park at the East Bay/Prioleau garage, which drops to a flat evening rate, and our <a href="downtown-charleston-sc-parking.html">downtown parking guide</a> covers the rest. For a quieter sunset facing west, <span class="biz">Aqua Terrace</span> looks across the Ashley River and the marina with fire pits, and <span class="biz">Revelry Brewing</span> serves rotating beers on a casual deck with bridge views.</p>
+            <figure class="photo pink">
+              <img src="img/rooftop-sunset-skyline.png" alt="Sunset over the Charleston skyline from a rooftop" loading="lazy" onerror="this.closest('figure').style.display='none'">
+              <figcaption>Golden hour on the peninsula.</figcaption>
+            </figure>
+
+          </section>
+          <section class="content-section" id="late">
+            <h2>The Rooftop That Turns Into a Party</h2>
+            <div class="time-tag"><i class="fa-solid fa-moon"></i>After 10pm</div>
+            <p><a href="https://www.ritualchs.com/" target="_blank" rel="noopener">Ritual</a> on Calhoun has a lush, Tulum-style deck with fire pits and DJs, and it shifts to full nightclub energy after 10. It's the best roof for a big group that wants to stay out. From there, Upper King is a short walk, and our <a href="upper-king-street-bars.html">Upper King Street guide</a> maps the bars block by block.</p>
+
+          </section>
+          <section class="content-section" id="beach">
+            <h2>Rooftops at the Beach and Across the Bridge</h2>
+            <div class="time-tag"><i class="fa-solid fa-umbrella-beach"></i>Outside downtown</div>
+            <p>On Isle of Palms, <a href="https://www.the-windjammer.com/" target="_blank" rel="noopener">The Windjammer</a> has a rooftop facing the Atlantic and plenty of Orange Crushes, and <span class="biz">The Nest</span> at <a href="https://www.wilddunesresort.com/" target="_blank" rel="noopener">Wild Dunes</a> is the calm, 21-and-up option with island views. In Mount Pleasant, <span class="biz">Mill Street Tavern</span> has a rooftop over Shem Creek with the Ravenel Bridge in the distance. Our <a href="shem-creek-bars.html">Shem Creek bar guide</a> covers the rest of the creek, and the <a href="isle-of-palms-vs-folly-beach.html">Isle of Palms vs. Folly comparison</a> helps pick a beach day to pair it with.</p>
+
+          </section>
+          <section class="content-section" id="tips">
+            <h2>How to Do a Rooftop With a Group</h2>
+            <div class="time-tag"><i class="fa-solid fa-list-check"></i>Read before you go</div>
+            <p><strong>Go early.</strong> The popular roofs fill at sunset on spring and fall weekends, and most don't hold tables for walk-in groups.</p>
+            <p><strong>Split up if you need to.</strong> Groups of ten often get seated faster as two groups of five.</p>
+            <p class="note">Weather closes rooftops fast in summer. Keep a ground-floor backup within a block, and check each bar's hours before you go.</p>
+
+          </section>
+
+        </div>
+
+        <div class="col-lg-4">
+          <aside class="sidebar mt-lg-4">
+            <div class="side-block">
+              <h4>Quick Picks</h4>
+              <p><strong>Dressy:</strong> Citrus Club, Fiat Lux</p>
+              <p><strong>Sunset:</strong> The Vendue, Aqua Terrace</p>
+              <p><strong>Late night:</strong> Ritual</p>
+              <p><strong>Beach:</strong> The Windjammer</p>
+            </div>
+            <div class="side-block">
+              <h4>Plan the Day</h4>
+              <p><a href="../index.html#mornings">Mornings: biscuits &amp; brunch</a></p>
+              <p><a href="../index.html#afternoons">Afternoons: boats &amp; beaches</a></p>
+              <p><a href="../index.html#sunset">Sunset on Shem Creek</a></p>
+              <p><a href="../index.html#dinner">Group dinners</a></p>
+              <p class="mb-0"><a href="../index.html#late-night">Upper King after dark</a></p>
+            </div>
+            <div class="side-block">
+              <h4>More Guides</h4>
+              <p><a href="rooftop-bars-in-charleston.html" class="current">Rooftop Bars</a></p>
+              <p><a href="upper-king-street-bars.html">Upper King Street</a></p>
+              <p><a href="charleston-boat-charters.html">Boat Charters</a></p>
+              <p><a href="charleston-at-night.html">Charleston at Night</a></p>
+              <p><a href="king-street-shopping.html">King Street Shopping</a></p>
+              <p><a href="shem-creek-bars.html">Shem Creek Bars</a></p>
+              <p><a href="best-resturants-in-charleston.html">Best Restaurants</a></p>
+              <p><a href="charleston-hidden-secrets-eats.html">Hidden Eats</a></p>
+              <p><a href="isle-of-palms-vs-folly-beach.html">Isle of Palms vs. Folly</a></p>
+              <p><a href="downtown-charleston-sc-parking.html">Downtown Parking</a></p>
+              <p><a href="charleston-bachelorette-party-cost.html">What It Costs</a></p>
+              <p><a href="charleston-bachelorette-house-rentals.html">Group House Rentals</a></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- Closing -->
+    <section class="closing">
+      <div class="container content-section">
+        <h2>Pick a Roof, Then Plan the Night</h2>
+        <p>Start on a rooftop, eat somewhere that can seat the whole crew, and finish on Upper King. The full weekend plan, from biscuits to last call, lives on our <a href="../index.html">Charleston bachelorette activities</a> page.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <h5>Guide</h5>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="best-resturants-in-charleston.html">Restaurants</a></li>
+            <li><a href="charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
+            <li><a href="downtown-charleston-sc-parking.html">Parking</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h5>Planning</h5>
+          <ul>
+            <li><a href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
+            <li><a href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
+            <li><a href="charleston-bachelorette-house-rentals.html">Group Rentals</a></li>
+            <li><a href="../index.html#itinerary">3-Day Plan</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5>Beach Trips</h5>
+          <ul>
+            <li><a href="folly-beach-trip.html">Folly Beach</a></li>
+            <li><a href="isle-of-palms-trip.html">Isle of Palms</a></li>
+          </ul>
+          <p class="contact-pink mt-3 mb-0">Charleston, SC</p>
+        </div>
+        <div class="col-md-3 text-md-end">
+          <a href="../index.html" class="neon-logo lg" aria-label="Back to home">
+            <span class="top">Charleston</span>
+            <span class="bottom">Bach Days</span>
+          </a>
+          <div class="socials mt-4">
+            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#ffffff" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Charleston Bachelorette Activities &middot; Independent and locally written &middot; <a href="#top" style="color:#fff;">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
