@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Charleston Bachelorette Activities | A Morning-to-Midnight Weekend</title>
-  <meta name="description" content="A Charleston bachelorette party weekend by time of day: biscuit runs and jazz brunch, party boats and beach days, Shem Creek sunsets, group dinners and Upper King nights.">
+  <title>Charleston Bachelorette Activities &amp; Party Ideas | Charleston, SC</title>
+  <meta name="description" content="Charleston bachelorette party activities by time of day: party boats, brunch spots, Folly Beach, Shem Creek sunsets, large-group dinners and rooftop bars in Charleston, SC.">
   <link rel="canonical" href="https://charlestonbacheloretteactivities.com/">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -15,123 +15,116 @@
 
   <style>
     :root{
-      --bg:#121212;
+      --bg:#ffffff;
       --black:#000;
       --blue:#4a8fd6;
-      --blue-light:#7db7f0;
-      --pink:#ff1f8f;
+      --blue-dark:#2f6fb5;
+      --sky:#b9dcf7;
+      --sky-mid:#5aa9e6;
+      --sky-dark:#2f6fb5;
+      --navy:#12355b;
       --yellow:#f8de22;
-      --text:#f1f1f1;
-      --muted:#b9b9b9;
+      --text:#2a2a2a;
+      --heading:#111;
+      --muted:#6b6b6b;
     }
     html{scroll-behavior:smooth;}
-    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:300;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
+    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:400;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
     h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;line-height:1.1;}
     p{margin-bottom:1.1rem;}
-    strong{font-weight:600;color:#fff;}
+    strong{font-weight:700;color:var(--heading);}
 
     /* ---------- Neon wordmark ---------- */
     .neon-logo{font-family:'Yellowtail',cursive;line-height:.85;text-decoration:none;display:inline-block;transform:rotate(-6deg);}
-    .neon-logo .top{display:block;color:#ff6fbc;font-size:2.1rem;text-shadow:0 0 4px var(--pink),0 0 12px var(--pink),0 0 22px var(--pink);}
-    .neon-logo .bottom{display:block;color:#a8d4ff;font-size:1.8rem;margin-left:1.2rem;text-shadow:0 0 4px var(--blue),0 0 12px var(--blue),0 0 22px var(--blue);}
+    .neon-logo .top{display:block;color:var(--navy);font-size:2.1rem;}
+    .neon-logo .bottom{display:block;color:#fff;text-shadow:0 1px 4px rgba(18,53,91,.35);font-size:1.8rem;margin-left:1.2rem;}
     .neon-logo.lg .top{font-size:3.4rem;}
     .neon-logo.lg .bottom{font-size:2.9rem;margin-left:2rem;}
 
     /* ---------- Header ---------- */
-    .topbar{background:var(--black);padding:1.1rem 0;}
-    .topbar .plan-link{color:var(--yellow);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
+    .topbar{background:var(--sky);padding:1.1rem 0;}
+    .topbar .plan-link{color:var(--navy);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
     .topbar .plan-link i{margin-right:.45rem;}
-    .mainnav{background:var(--blue);}
+    .mainnav{background:var(--sky-dark);}
     .mainnav .nav-link{color:#fff;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.92rem;letter-spacing:-.2px;padding:.95rem .7rem !important;}
-    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--pink);}
-    .mainnav .dropdown-menu{background:var(--black);border:1px solid var(--blue);border-radius:0;}
-    .mainnav .dropdown-item{color:#fff;font-size:.95rem;}
-    .mainnav .dropdown-item:hover{background:var(--blue);color:#fff;}
-    .mainnav .navbar-toggler{border-color:rgba(255,255,255,.6);}
+    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--sky);}
+    .mainnav .dropdown-menu{background:#fff;border:none;border-radius:0;box-shadow:0 8px 24px rgba(0,0,0,.12);}
+    .mainnav .dropdown-item{color:var(--text);font-size:.95rem;}
+    .mainnav .dropdown-item:hover{background:var(--sky);color:var(--navy);}
+    .mainnav .navbar-toggler{border:none;}
     .mainnav .navbar-toggler-icon{filter:invert(1);}
 
-    /* ---------- Decorative shapes ---------- */
     .page-wrap{position:relative;}
-    .shape{position:absolute;pointer-events:none;opacity:.55;z-index:0;}
-    .shape.sq{width:56px;height:56px;border:3px solid #8a4c86;transform:rotate(-8deg);}
-    .shape.ci{width:58px;height:58px;border:3px solid #5b4f8f;border-radius:50%;}
-    @media (max-width:991px){.shape{display:none;}}
 
     /* ---------- Hero ---------- */
-    .hero h1{color:var(--blue);font-size:clamp(2rem,5vw,3.6rem);text-align:center;margin:2.4rem 0 .6rem;}
-    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--pink);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
+    .hero h1{color:var(--sky-mid);font-size:clamp(2rem,5vw,3.6rem);text-align:center;margin:2.8rem 0 .6rem;}
+    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--black);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
     .hero p{font-size:1.2rem;}
-    .clock-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin:1.4rem 0 .4rem;}
-    .clock-strip a{border:1px solid rgba(74,143,214,.65);color:#fff;text-decoration:none;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.85rem;padding:.45rem .9rem;}
-    .clock-strip a i{color:var(--yellow);margin-right:.35rem;}
-    .clock-strip a:hover{border-color:var(--pink);color:var(--pink);}
+    .clock-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem;margin:1.6rem 0 .4rem;}
+    .clock-strip a{color:var(--heading);text-decoration:none;border:none;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.85rem;}
+    .clock-strip a i{color:var(--sky-mid);margin-right:.35rem;}
+    .clock-strip a:hover{color:var(--sky-dark);}
 
     /* ---------- Content ---------- */
     main{position:relative;z-index:1;}
-    .content-section{padding-top:2.4rem;}
-    .content-section h2{color:#fff;font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
-    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--yellow);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
+    .content-section{padding-top:3rem;}
+    .content-section h2{color:var(--heading);font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
+    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--sky-dark);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
     .time-tag i{margin-right:.4rem;}
-    .content-section h3{color:var(--blue-light);font-size:1.2rem;margin:1.6rem 0 .6rem;}
-    .content-section a,.hero a{color:var(--pink);font-weight:400;text-decoration:none;border-bottom:1px dotted rgba(255,31,143,.6);}
-    .content-section a:hover,.hero a:hover{color:#ff7cc0;border-bottom-style:solid;}
-    .biz{font-weight:600;color:#fff;}
+    .content-section h3{color:var(--blue-dark);font-size:1.2rem;margin:1.8rem 0 .6rem;}
+    .content-section a,.hero a{color:var(--sky-dark);font-weight:600;text-decoration:none;border:none;}
+    .content-section a:hover,.hero a:hover{color:var(--sky-mid);text-decoration:underline;}
+    .biz{font-weight:700;color:var(--heading);}
     .lead-line{margin-bottom:.6rem;}
-    .note{font-size:.98rem;color:var(--muted);border-left:3px solid var(--yellow);padding-left:.9rem;margin:1.2rem 0 0;}
+    .note{font-size:1rem;color:var(--muted);font-style:italic;margin:1.2rem 0 0;}
 
     /* ---------- Inline photos ---------- */
-    .photo{margin:1.6rem 0;border:1px solid rgba(74,143,214,.55);box-shadow:0 0 14px rgba(74,143,214,.3);background:var(--black);}
-    .photo.pink{border-color:rgba(255,31,143,.55);box-shadow:0 0 14px rgba(255,31,143,.3);}
-    .photo img{width:100%;height:340px;object-fit:cover;display:block;}
-    .photo figcaption{font-size:.85rem;color:var(--muted);padding:.55rem .9rem;}
+    .photo{margin:1.8rem 0;}
+    .photo img{width:100%;height:340px;object-fit:cover;display:block;border-radius:6px;}
+    .photo figcaption{font-size:.88rem;color:var(--muted);padding:.55rem 0 0;}
     @media (max-width:575px){.photo img{height:230px;}}
 
-    /* ---------- Feature cards ---------- */
-    .feature{background:var(--black);border:1px solid rgba(255,31,143,.6);box-shadow:0 0 16px rgba(255,31,143,.25);margin-bottom:2.2rem;}
-    .feature.blue{border-color:rgba(74,143,214,.65);box-shadow:0 0 16px rgba(74,143,214,.25);}
-    .feature .img-col{background:#0b0b0b;min-height:260px;}
-    .feature .img-col img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block;}
-    .feature .body{padding:1.8rem 1.8rem 1.5rem;}
-    .feature h3{color:#fff;font-size:1.7rem;margin:0 0 .4rem;}
-    .feature .sub{font-weight:300;text-transform:uppercase;font-size:1.25rem;margin-bottom:.8rem;color:#fff;}
+    /* ---------- Featured picks ---------- */
+    .feature{margin:2rem 0 2.6rem;}
+    .feature .img-col img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;border-radius:6px;}
+    .feature .body{padding:1.2rem 0 0;}
+    @media (min-width:768px){.feature .body{padding:0 0 0 1.8rem;}}
+    .feature h3{color:var(--heading);font-size:1.7rem;margin:0 0 .3rem;}
+    .feature .sub{font-weight:400;text-transform:uppercase;font-size:1.05rem;letter-spacing:1px;margin-bottom:.8rem;color:var(--blue-dark);}
     .feature ul{list-style:none;padding:0;margin:0 0 1.3rem;}
-    .feature li{text-transform:uppercase;font-size:.95rem;font-weight:400;padding:.28rem 0 .28rem 1.2rem;position:relative;}
-    .feature li::before{content:"";position:absolute;left:0;top:.85rem;width:6px;height:6px;border-radius:50%;background:var(--pink);}
-    .btn-yellow{background:var(--yellow);color:#111 !important;border-radius:50px;padding:.7rem 2.2rem;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;border:none !important;text-decoration:none;display:inline-block;}
-    .btn-yellow:hover{background:#fff27a;}
-    .price{color:var(--yellow);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.05rem;}
-
-    /* ---------- Vibe box ---------- */
-    .rules{background:var(--black);border:1px solid rgba(248,222,34,.45);padding:1.8rem;margin-top:.4rem;}
+    .feature li{font-size:1rem;padding:.2rem 0 .2rem 1.2rem;position:relative;}
+    .feature li::before{content:"";position:absolute;left:0;top:.8rem;width:6px;height:6px;border-radius:50%;background:var(--sky-mid);}
+    .btn-yellow{background:var(--yellow);color:#111 !important;border-radius:50px;padding:.7rem 2.2rem;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;border:none !important;text-decoration:none !important;display:inline-block;}
+    .btn-yellow:hover{background:#ffe94d;}
+    .price{color:var(--heading);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.05rem;}
 
     /* ---------- Sidebar ---------- */
-    .sidebar{background:var(--black);border:1px solid #2d2d2d;padding:1.6rem;position:sticky;top:1.2rem;}
-    .sidebar h4{font-size:1.5rem;color:#fff;margin-bottom:1rem;}
-    .tag{display:inline-block;background:var(--blue);color:#fff;font-size:.88rem;font-weight:400;padding:.35rem .8rem;margin:0 .35rem .5rem 0;text-decoration:none;}
-    .tag:hover{background:var(--pink);color:#fff;}
-    .side-block{border-top:1px solid #2d2d2d;margin-top:1.4rem;padding-top:1.4rem;font-size:.98rem;}
+    .sidebar{padding:1rem 0 0;position:sticky;top:1.2rem;}
+    .sidebar h4{font-size:1.4rem;color:var(--heading);margin-bottom:1rem;}
+    .tag{display:inline-block;background:#eef4fb;color:var(--blue-dark);font-size:.88rem;font-weight:600;padding:.35rem .8rem;margin:0 .35rem .5rem 0;text-decoration:none;border-radius:50px;}
+    .tag:hover{background:var(--sky);color:var(--navy);}
+    .side-block{margin-top:2.2rem;font-size:.98rem;}
     .side-block p{margin-bottom:.7rem;}
-    .side-block a{color:var(--blue-light);text-decoration:none;}
-    .side-block a:hover{color:var(--pink);}
+    .side-block a{color:var(--blue-dark);text-decoration:none;font-weight:600;}
+    .side-block a:hover{color:var(--sky-dark);}
 
     /* ---------- Itinerary ---------- */
-    .day{border-left:3px solid var(--pink);padding:.2rem 0 .2rem 1.1rem;margin-bottom:1.3rem;}
-    .day:nth-child(even){border-left-color:var(--blue);}
-    .day .label{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;color:var(--yellow);font-size:1rem;margin-bottom:.2rem;}
+    .day{margin-bottom:1.5rem;}
+    .day .label{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;color:var(--blue-dark);font-size:1rem;margin-bottom:.2rem;}
 
     /* ---------- Closing ---------- */
     .closing{padding:2.6rem 0 3.5rem;}
 
     /* ---------- Footer ---------- */
-    footer{background:var(--black);padding:3rem 0 0;}
-    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:#fff;margin-bottom:1rem;}
+    footer{background:var(--sky);color:var(--navy);padding:3rem 0 0;}
+    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:var(--navy);margin-bottom:1rem;}
     footer ul{list-style:none;padding:0;margin:0;}
     footer li{margin-bottom:.45rem;}
-    footer li a{color:#fff;text-decoration:none;font-weight:300;}
-    footer li a:hover{color:var(--pink);}
-    footer .contact-pink{color:var(--pink);}
-    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:#fff !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
-    .footer-bottom{border-top:1px solid #444;margin-top:2.5rem;padding:.9rem 0;text-align:center;font-size:.98rem;}
+    footer li a{color:var(--navy);text-decoration:none;font-weight:300;}
+    footer li a:hover{color:var(--sky-dark);text-decoration:underline;}
+    footer .contact-tag{color:var(--navy);font-weight:600;}
+    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:var(--navy) !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
+    .footer-bottom{background:var(--sky-dark);color:#fff;margin-top:2.5rem;padding:.9rem 0 1.2rem;text-align:center;font-size:.98rem;}
   </style>
 </head>
 <body id="top">
@@ -166,8 +159,9 @@
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="blogs/best-resturants-in-charleston.html">Best Restaurants</a></li>
                 <li><a class="dropdown-item" href="blogs/charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
-                <li><a class="dropdown-item" href="blogs/folly-beach-trip.html">Folly Beach Trip</a></li>
-                <li><a class="dropdown-item" href="blogs/isle-of-palms-trip.html">Isle of Palms Trip</a></li>
+                <li><a class="dropdown-item" href="blogs/isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a></li>
+                <li><a class="dropdown-item" href="blogs/charleston-yoga-pilates.html">Beach Yoga &amp; Pilates</a></li>
+                <li><a class="dropdown-item" href="blogs/charleston-at-night.html">Charleston at Night</a></li>
                 <li><a class="dropdown-item" href="blogs/downtown-charleston-sc-parking.html">Downtown Parking</a></li>
                 <li><a class="dropdown-item" href="blogs/why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
                 <li><a class="dropdown-item" href="blogs/charleston-bachelorette-party-cost.html">What It Costs</a></li>
@@ -183,19 +177,14 @@
   </header>
 
   <div class="page-wrap">
-    <span class="shape ci" style="top:700px;right:4%;"></span>
-    <span class="shape sq" style="top:1650px;right:7%;"></span>
-    <span class="shape ci" style="top:2700px;left:2%;"></span>
-    <span class="shape sq" style="top:3800px;left:3%;transform:rotate(12deg);"></span>
-    <span class="shape ci" style="top:4900px;right:3%;"></span>
 
     <!-- Hero -->
     <section class="hero">
       <div class="container">
         <h1>Charleston Bachelorette Activities</h1>
-        <div class="kicker">Planned by the clock, from biscuits to last call</div>
+        <div class="kicker">Bachelorette things to do in Charleston, SC, from biscuits to last call</div>
         <p>Most roundups of Charleston bachelorette party ideas hand you a list and leave you to sort it out. This page is built around the shape of an actual day: what to do when everyone's moving slow, where to be when the sun drops, and where the night ends up. Along the way, it names local vendors and top picks in Charleston, SC, so you can decide which ideas fit your group and start planning.</p>
-        <p>Some of the best hours of a bach trip happen on a boat in the harbor, on the sand we have some unique picks that fit. Still deciding on the city? Start with <a href="blogs/why-charleston-for-a-bachelorette.html">why Charleston works for a bach weekend</a>.</p>
+        <p>The best hours of a bach trip happen on a party boat in the harbor, on the sand at Folly Beach and on a rooftop after dark, and each part of the day below has picks for all three. Still deciding on the city? Start with <a href="blogs/why-charleston-for-a-bachelorette.html">why Charleston works for a bach weekend</a>.</p>
         <div class="clock-strip">
           <a href="#mornings"><i class="fa-solid fa-mug-hot"></i>Morning</a>
           <a href="#afternoons"><i class="fa-solid fa-sun"></i>Afternoon</a>
@@ -216,17 +205,17 @@
           <section class="content-section" id="featured">
             <h2>Lock These In First</h2>
             <div class="time-tag"><i class="fa-solid fa-calendar-check"></i>Book before the flights</div>
-            <p>Two bookings decide how the whole weekend feels, and both sell out on spring and fall weekends. Get them on the calendar, then fill in everything around them. Our <a href="blogs/charleston-bachelorette-party-cost.html">per-person cost breakdown</a> shows how they fit the budget.</p>
+            <p>Two bookings decide how a Charleston bachelorette party feels, and both sell out on spring and fall weekends. Get them on the calendar, then fill in everything around them. Our breakdown of <a href="blogs/charleston-bachelorette-party-cost.html">how much a Charleston bachelorette party costs</a> shows how they fit the budget.</p>
 
             <article class="feature">
-              <div class="row g-0">
+              <div class="row g-0 align-items-center">
                 <div class="col-md-5 img-col">
-                  <img src="img/captain-boat.png" alt="Party catamaran cruising Charleston Harbor with a bachelorette group" loading="lazy" onerror="this.style.display='none'">
+                  <img src="img/captain-boat.png" alt="Charleston bachelorette party boat cruising the harbor with a bachelorette group" loading="lazy" onerror="this.style.display='none'">
                 </div>
                 <div class="col-md-7">
                   <div class="body">
                     <h3>Captain Cocktail Cruises</h3>
-                    <div class="sub">Charleston Party Boats</div>
+                    <div class="sub">Charleston Bachelorette Party Boat</div>
                     <ul>
                       <li>Private boating for big crews</li>
                       <li>Holds up to 40 guests</li>
@@ -242,8 +231,8 @@
               </div>
             </article>
 
-            <article class="feature blue">
-              <div class="row g-0">
+            <article class="feature">
+              <div class="row g-0 align-items-center">
                 <div class="col-md-5 img-col">
                   <img src="img/michael.jpg" alt="Michael At Your Place private bachelorette show at a Charleston rental" loading="lazy" onerror="this.style.display='none'">
                 </div>
@@ -274,10 +263,10 @@
             <h2>Mornings Worth Getting Up For</h2>
             <div class="time-tag"><i class="fa-solid fa-mug-hot"></i>8am to noon</div>
             <p>Nobody wants a full sit-down at 9am after night one, so start with a runner. Send one person up King Street to <a href="https://calliesbiscuits.com/pages/hot-little-biscuit-landing" target="_blank" rel="noopener">Callie's Hot Little Biscuit</a> with an order placed in the app, and bring back a box of ham and hot honey chicken biscuits for the porch. <a href="https://www.sweetpalmcoffee.com/" target="_blank" rel="noopener">Sweet Palm Coffee</a> handles the coffee run and a breakfast-to-lunch menu for anyone who wants more than a biscuit.</p>
-            <p>The proper brunch belongs to the morning after the big night. <a href="https://www.churchandunion.com/" target="_blank" rel="noopener">Church &amp; Union</a> is the one built for a crowd, with long tables under stained glass in a converted church on North Market, and it books on OpenTable. <span class="biz">High Cotton</span> on East Bay does a dressier Lowcountry brunch with live jazz. <span class="biz">Millers All Day</span> on Lower King is the photogenic pick for hot honey chicken and grits, but weekend lines get long, so call ahead with a big group.</p>
+            <p>The proper brunch belongs to the morning after the big night. Of the Charleston bachelorette brunch spots, <a href="https://www.churchandunion.com/" target="_blank" rel="noopener">Church &amp; Union</a> is the one built for a crowd, with long tables under stained glass in a converted church on North Market, and it books on OpenTable. <span class="biz">High Cotton</span> on East Bay does a dressier Lowcountry brunch with live jazz. <span class="biz">Millers All Day</span> on Lower King is the photogenic pick for hot honey chicken and grits, but weekend lines get long, so call ahead with a big group.</p>
 
             <figure class="photo">
-              <img src="img/church-union.png" alt="Brunch tables under stained glass windows in a converted Charleston church" loading="lazy" onerror="this.closest('figure').style.display='none'">
+              <img src="img/church-union.png" alt="Bachelorette brunch tables under stained glass at Church and Union in Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
               <figcaption>Brunch under a cathedral ceiling, no reservation stress.</figcaption>
             </figure>
 
@@ -292,23 +281,23 @@
             <h3>Out on the Harbor</h3>
             <p>Of all the Charleston bachelorette party activities, a boat is the single most popular afternoon in town, and the format matters more than the boat. The <a href="https://charlestonyachttours.com" target="_blank" rel="noopener">Charleston Yacht Tours</a> crew runs private charters with a three-hour island stop, fun for groups too small to fill a boat. The <a href="https://tikitoursofcharleston.com/" target="_blank" rel="noopener">Friki Tiki</a> is a floating tiki bar that takes up to 20 for a flat group rate, with a splash stop if anyone wants to jump in. Book an afternoon departure. Morning boats after a late night rarely go well.</p>
 
-            <figure class="photo pink">
+            <figure class="photo">
               <img src="img/yacht-tour.png" alt="Floating yacht tour bar boat on Harbor" loading="lazy" onerror="this.closest('figure').style.display='none'">
               <figcaption>Afternoon departures win every time.</figcaption>
             </figure>
 
             <h3>A Beach Day Instead</h3>
-            <p>Two islands, two moods. <a href="blogs/folly-beach-trip.html">Folly Beach</a> is the laid-back surf town, where <a href="https://islasurfschool-charleston.com/" target="_blank" rel="noopener">Isla Surf School</a> runs group lessons and <a href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Charleston SUP Safaris</a> paddles the flat Folly River. <a href="blogs/isle-of-palms-trip.html">Isle of Palms</a> is quieter, with the big county park on Front Beach and <a href="https://nature-tours.com/" target="_blank" rel="noopener">Barrier Island Eco Tours</a> leaving the marina for Capers Island. Both are dry beaches, so the drinks stay on the porch.</p>
+            <p>Two islands, two moods. Folly Beach is the laid-back surf town and the easy pick for a Folly Beach bachelorette day, where <a href="https://islasurfschool-charleston.com/" target="_blank" rel="noopener">Isla Surf School</a> runs group lessons and <a href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Charleston SUP Safaris</a> paddles the flat Folly River. Isle of Palms is quieter, with the big county park on Front Beach and <a href="https://nature-tours.com/" target="_blank" rel="noopener">Barrier Island Eco Tours</a> leaving the marina for Capers Island. Both are dry beaches, so the drinks stay on the porch. Torn between them? Our <a href="blogs/isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a> comparison breaks it down, and for a slower start to the day, book a private <a href="blogs/charleston-yoga-pilates.html">beach yoga or Pilates class</a> on the sand.</p>
 
             <h3>Staying Downtown</h3>
-            <p>For a group that would rather not leave the peninsula, take a guided paddle with <a href="https://coastalexpeditions.com/shem-creek/" target="_blank" rel="noopener">Coastal Expeditions</a> out of Shem Creek, or spend the afternoon working down King Street's boutiques before an early dinner.</p>
+            <p>For a group that would rather not leave the peninsula, take a guided paddle with <a href="https://coastalexpeditions.com/shem-creek/" target="_blank" rel="noopener">Coastal Expeditions</a> out of Shem Creek, or spend the afternoon working down <a href="blogs/king-street-shopping.html">King Street's boutiques</a> before an early dinner.</p>
           </section>
 
           <!-- Sunset -->
           <section class="content-section" id="sunset">
             <h2>Golden Hour Across the Bridge</h2>
             <div class="time-tag"><i class="fa-solid fa-water"></i>5pm to 7pm</div>
-            <p>The best sunset in the area is a ten-minute ride over the Ravenel Bridge, on Shem Creek in Mount Pleasant. <a href="https://www.redsicehouse.com/" target="_blank" rel="noopener">Red's Ice House</a> is the old shrimp-boat icehouse turned deck bar, and the rooftop crow's nest looks straight down the creek as the boats come in. Order peel-and-eat shrimp and a bucket of beers. If the group wants to sit down, <a href="https://www.nicoshemcreek.com/" target="_blank" rel="noopener">NICO</a> next door has a wood-fired, French-leaning menu and the best oyster list on the creek.</p>
+            <p>The best sunset in the area is a ten-minute ride over the Ravenel Bridge, on Shem Creek in Mount Pleasant. <a href="https://www.redsicehouse.com/" target="_blank" rel="noopener">Red's Ice House</a> is the old shrimp-boat icehouse turned deck bar, and the rooftop crow's nest looks straight down the creek as the boats come in. Order peel-and-eat shrimp and a bucket of beers. More decks on the creek are in our guide to <a href="blogs/shem-creek-bars.html">Shem Creek bars</a>. If the group wants to sit down, <a href="https://www.nicoshemcreek.com/" target="_blank" rel="noopener">NICO</a> next door has a wood-fired, French-leaning menu and the best oyster list on the creek.</p>
 
             <figure class="photo">
               <img src="img/kayakk.png" alt="Sunset over the Shem Creek marsh in Mount Pleasant" loading="lazy" onerror="this.closest('figure').style.display='none'">
@@ -322,19 +311,19 @@
           <section class="content-section" id="dinner">
             <h2>Dinner for the Whole Crew</h2>
             <div class="time-tag"><i class="fa-solid fa-utensils"></i>7pm to 9pm</div>
-            <p>Most famous Charleston dining rooms are built for four, so pick places that can hold you. For the dress-up night, <a href="https://www.michaelmina.net/restaurants/sorelle/" target="_blank" rel="noopener">Sorelle</a> on Broad Street has a third-floor private room for ten, with full buyouts for bigger groups, and books 60 days out. <a href="https://www.huskrestaurant.com/" target="_blank" rel="noopener">Husk</a> on Queen Street handles private events by email, so reach out the day the date is set.</p>
+            <p>Most famous Charleston dining rooms are built for four, so a large bachelorette party needs places that can hold everyone. For the dress-up night, <a href="https://www.michaelmina.net/restaurants/sorelle/" target="_blank" rel="noopener">Sorelle</a> on Broad Street has a third-floor private room for ten, with full buyouts for bigger groups, and books 60 days out. <a href="https://www.huskrestaurant.com/" target="_blank" rel="noopener">Husk</a> on Queen Street handles private events by email, so reach out the day the date is set.</p>
             <p>On the casual nights, go loud. <a href="https://lewisbarbecue.com/" target="_blank" rel="noopener">Lewis Barbecue</a> in NoMo serves Texas brisket at the counter and has a side yard made for pitchers of margaritas. <a href="https://www.leonsoystershop.com/" target="_blank" rel="noopener">Leon's</a> on Upper King does fried chicken and chargrilled oysters on a patio, and <a href="https://www.xiaobaobiscuit.com/" target="_blank" rel="noopener">Xiao Bao Biscuit</a> serves bold Asian plates in a converted gas station. Spending the night in Mount Pleasant? <a href="https://www.pagesokragrill.com/" target="_blank" rel="noopener">Page's Okra Grill</a> takes reservations and has the shrimp and grits.</p>
-            <p class="note">The full breakdown of who can seat ten or more, and which famous spots to skip with a big group, is in our <a href="blogs/best-resturants-in-charleston.html">restaurant guide</a>.</p>
+            <p class="note">The full breakdown of who can seat ten or more, and which famous spots to skip with a big group, is in our guide to <a href="blogs/best-resturants-in-charleston.html">restaurants for a bachelorette party</a>.</p>
           </section>
 
           <!-- Late night -->
           <section class="content-section" id="late-night">
-            <h2>Upper King After Dark</h2>
+            <h2>Charleston at Night on Upper King</h2>
             <div class="time-tag"><i class="fa-solid fa-moon"></i>9pm to last call</div>
-            <p>Start the night dressed up. <a href="https://www.hotelbennett.com/dining-and-lounges/camellias" target="_blank" rel="noopener">Camellias</a>, the pink champagne bar at Hotel Bennett, is the group photo, and the rooftop at <a href="https://www.ritualchs.com/" target="_blank" rel="noopener">Ritual</a> on Calhoun has DJs and tables with a skyline view.</p>
+            <p>Start the night dressed up. <a href="https://www.hotelbennett.com/dining-and-lounges/camellias" target="_blank" rel="noopener">Camellias</a>, the pink champagne bar at Hotel Bennett, is the group photo, and the rooftop bar at <a href="https://www.ritualchs.com/" target="_blank" rel="noopener">Ritual</a> on Calhoun has DJs and tables with a skyline view.</p>
 
-            <figure class="photo pink">
-              <img src="img/rooftopbar.png" alt="Rooftop bar lights over downtown Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
+            <figure class="photo">
+              <img src="img/rooftopbar.png" alt="Rooftop bar lights over downtown Charleston at night" loading="lazy" onerror="this.closest('figure').style.display='none'">
               <figcaption>Rooftop first, dance floor second.</figcaption>
             </figure>
 
@@ -344,9 +333,9 @@
 
           <!-- Stay & decor -->
           <section class="content-section" id="stay">
-            <h2>Home Base and the Setup</h2>
+            <h2>Bachelorette Rentals and the Setup</h2>
             <div class="time-tag"><i class="fa-solid fa-house"></i>Where the weekend lives</div>
-            <p>Pick a base based on which half of the weekend matters more. A downtown rowhouse from <a href="https://eastbaycompany.com/" target="_blank" rel="noopener">East Bay Company</a> sleeps eight to twelve within walking distance of King Street. For the beach version, <a href="https://www.tidesfollybeach.com/" target="_blank" rel="noopener">Tides Folly Beach</a> puts everyone in oceanfront rooms next to the pier, and <a href="https://www.wilddunesresort.com/" target="_blank" rel="noopener">Wild Dunes</a> on Isle of Palms has villas and homes with resort perks. City rules keep big whole-house rentals rare downtown, so our <a href="blogs/charleston-bachelorette-house-rentals.html">group house rental guide</a> covers where the large houses are and what to check before booking.</p>
+            <p>Pick a base based on which half of the weekend matters more. A downtown rowhouse from <a href="https://eastbaycompany.com/" target="_blank" rel="noopener">East Bay Company</a> sleeps eight to twelve within walking distance of King Street. For the beach version, <a href="https://www.tidesfollybeach.com/" target="_blank" rel="noopener">Tides Folly Beach</a> puts everyone in oceanfront rooms next to the pier, and <a href="https://www.wilddunesresort.com/" target="_blank" rel="noopener">Wild Dunes</a> on Isle of Palms has villas and homes with resort perks. City rules keep big whole-house rentals rare downtown, so our guide to <a href="blogs/charleston-bachelorette-house-rentals.html">Charleston bachelorette house rentals</a> covers where the large houses are and what to check before booking.</p>
 
             <figure class="photo">
               <img src="img/chas-2.png" alt="Historic rowhouse rental on East Bay Street in Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
@@ -395,6 +384,7 @@
               <a href="#afternoons" class="tag">Surf Lessons</a>
               <a href="#afternoons" class="tag">Paddleboarding</a>
               <a href="#afternoons" class="tag">Eco Tours</a>
+              <a href="blogs/charleston-yoga-pilates.html" class="tag">Beach Yoga</a>
               <a href="#sunset" class="tag">Shem Creek</a>
               <a href="#sunset" class="tag">Sunset Decks</a>
               <a href="#dinner" class="tag">Private Dining</a>
@@ -415,7 +405,13 @@
               <p><a href="blogs/downtown-charleston-sc-parking.html">Downtown Parking</a></p>
               <p><a href="blogs/why-charleston-for-a-bachelorette.html">Why Charleston</a></p>
               <p><a href="blogs/charleston-bachelorette-party-cost.html">What It Costs</a></p>
-              <p class="mb-0"><a href="blogs/charleston-bachelorette-house-rentals.html">Group House Rentals</a></p>
+              <p><a href="blogs/charleston-bachelorette-house-rentals.html">Group House Rentals</a></p>
+              <p><a href="blogs/isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a></p>
+              <p><a href="blogs/charleston-yoga-pilates.html">Beach Yoga &amp; Pilates</a></p>
+              <p><a href="blogs/charleston-at-night.html">Charleston at Night</a></p>
+              <p><a href="blogs/upper-king-street-bars.html">Upper King Street Bars</a></p>
+              <p><a href="blogs/shem-creek-bars.html">Shem Creek Bars</a></p>
+              <p class="mb-0"><a href="blogs/king-street-shopping.html">King Street Shopping</a></p>
             </div>
           </aside>
         </div>
@@ -427,7 +423,7 @@
     <section class="closing">
       <div class="container content-section">
         <h2>Fill In the Clock</h2>
-        <p>One boat, one beach, one big table and one late night. Everything else is a bonus. Pick a lane for each part of the day, book the first two before anyone buys a flight, and let Charleston handle the rest. <strong>Know a spot we should add? <a href="contact.html">Send it our way.</a></strong></p>
+        <p>One boat, one beach, one big table and one late night. Everything else is a bonus. Pick one of these Charleston bachelorette ideas for each part of the day, book the first two before anyone buys a flight, and let Charleston handle the rest. <strong>Know a spot we should add? <a href="contact.html">Send it our way.</a></strong></p>
       </div>
     </section>
   </div>
@@ -465,7 +461,7 @@
             <li><a href="blogs/charleston-bachelorette-party-cost.html">What It Costs</a></li>
             <li><a href="blogs/charleston-bachelorette-house-rentals.html">Group Rentals</a></li>
           </ul>
-          <p class="contact-pink mt-3 mb-0">Charleston, SC</p>
+          <p class="contact-tag mt-3 mb-0">Charleston, SC</p>
         </div>
         <div class="col-md-3 text-md-end">
           <a href="index.html" class="neon-logo lg" aria-label="Back to home">
@@ -473,7 +469,7 @@
             <span class="bottom">Bach Days</span>
           </a>
           <div class="socials mt-4">
-            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#ffffff" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
+            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#12355b" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
           </div>
         </div>
       </div>

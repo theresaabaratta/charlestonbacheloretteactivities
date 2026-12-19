@@ -14,80 +14,136 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@300;400;600&family=Yellowtail&display=swap" rel="stylesheet">
 
   <style>
-    :root{--bg:#121212;--black:#000;--blue:#4a8fd6;--blue-light:#7db7f0;--pink:#ff1f8f;--yellow:#f8de22;--text:#f1f1f1;--muted:#b9b9b9;}
+    :root{
+      --bg:#ffffff;
+      --black:#000;
+      --blue:#4a8fd6;
+      --blue-dark:#2f6fb5;
+      --sky:#b9dcf7;
+      --sky-mid:#5aa9e6;
+      --sky-dark:#2f6fb5;
+      --navy:#12355b;
+      --yellow:#f8de22;
+      --text:#2a2a2a;
+      --heading:#111;
+      --muted:#6b6b6b;
+    }
     html{scroll-behavior:smooth;}
-    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:300;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
+    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:400;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
     h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;line-height:1.1;}
     p{margin-bottom:1.1rem;}
-    strong{font-weight:600;color:#fff;}
+    strong{font-weight:700;color:var(--heading);}
+
+    /* ---------- Neon wordmark ---------- */
     .neon-logo{font-family:'Yellowtail',cursive;line-height:.85;text-decoration:none;display:inline-block;transform:rotate(-6deg);}
-    .neon-logo .top{display:block;color:#ff6fbc;font-size:2.1rem;text-shadow:0 0 4px var(--pink),0 0 12px var(--pink),0 0 22px var(--pink);}
-    .neon-logo .bottom{display:block;color:#a8d4ff;font-size:1.8rem;margin-left:1.2rem;text-shadow:0 0 4px var(--blue),0 0 12px var(--blue),0 0 22px var(--blue);}
+    .neon-logo .top{display:block;color:var(--navy);font-size:2.1rem;}
+    .neon-logo .bottom{display:block;color:#fff;text-shadow:0 1px 4px rgba(18,53,91,.35);font-size:1.8rem;margin-left:1.2rem;}
     .neon-logo.lg .top{font-size:3.4rem;}
     .neon-logo.lg .bottom{font-size:2.9rem;margin-left:2rem;}
-    .topbar{background:var(--black);padding:1.1rem 0;}
-    .topbar .plan-link{color:var(--yellow);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
+
+    /* ---------- Header ---------- */
+    .topbar{background:var(--sky);padding:1.1rem 0;}
+    .topbar .plan-link{color:var(--navy);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
     .topbar .plan-link i{margin-right:.45rem;}
-    .mainnav{background:var(--blue);}
+    .mainnav{background:var(--sky-dark);}
     .mainnav .nav-link{color:#fff;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.92rem;letter-spacing:-.2px;padding:.95rem .7rem !important;}
-    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--pink);}
-    .mainnav .dropdown-menu{background:var(--black);border:1px solid var(--blue);border-radius:0;}
-    .mainnav .dropdown-item{color:#fff;font-size:.95rem;}
-    .mainnav .dropdown-item:hover,.mainnav .dropdown-item.active{background:var(--blue);color:#fff;}
-    .mainnav .navbar-toggler{border-color:rgba(255,255,255,.6);}
+    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--sky);}
+    .mainnav .dropdown-menu{background:#fff;border:none;border-radius:0;box-shadow:0 8px 24px rgba(0,0,0,.12);}
+    .mainnav .dropdown-item{color:var(--text);font-size:.95rem;}
+    .mainnav .dropdown-item:hover{background:var(--sky);color:var(--navy);}
+    .mainnav .navbar-toggler{border:none;}
     .mainnav .navbar-toggler-icon{filter:invert(1);}
+
     .page-wrap{position:relative;}
-    .shape{position:absolute;pointer-events:none;opacity:.55;z-index:0;}
-    .shape.sq{width:56px;height:56px;border:3px solid #8a4c86;transform:rotate(-8deg);}
-    .shape.ci{width:58px;height:58px;border:3px solid #5b4f8f;border-radius:50%;}
-    @media (max-width:991px){.shape{display:none;}}
-    .crumbs{font-size:.85rem;color:var(--muted);text-align:center;margin-top:1.6rem;}
-    .crumbs a{color:var(--blue-light);text-decoration:none;}
-    .hero h1{color:var(--blue);font-size:clamp(1.9rem,4.6vw,3.3rem);text-align:center;margin:.8rem 0 .6rem;}
-    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--pink);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
+
+    /* ---------- Hero ---------- */
+    .hero h1{color:var(--sky-mid);font-size:clamp(2rem,5vw,3.6rem);text-align:center;margin:2.8rem 0 .6rem;}
+    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--black);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
     .hero p{font-size:1.2rem;}
+    .clock-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem;margin:1.6rem 0 .4rem;}
+    .clock-strip a{color:var(--heading);text-decoration:none;border:none;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.85rem;}
+    .clock-strip a i{color:var(--sky-mid);margin-right:.35rem;}
+    .clock-strip a:hover{color:var(--sky-dark);}
+
+    /* ---------- Content ---------- */
     main{position:relative;z-index:1;}
-    .content-section{padding-top:2.4rem;}
-    .content-section h2{color:#fff;font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
-    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--yellow);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
+    .content-section{padding-top:3rem;}
+    .content-section h2{color:var(--heading);font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
+    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--sky-dark);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
     .time-tag i{margin-right:.4rem;}
-    .content-section h3{color:var(--blue-light);font-size:1.2rem;margin:1.6rem 0 .6rem;}
-    .content-section a,.hero a{color:var(--pink);font-weight:400;text-decoration:none;border-bottom:1px dotted rgba(255,31,143,.6);}
-    .content-section a:hover,.hero a:hover{color:#ff7cc0;border-bottom-style:solid;}
-    .biz{font-weight:600;color:#fff;}
-    .note{font-size:.98rem;color:var(--muted);border-left:3px solid var(--yellow);padding-left:.9rem;margin:1.2rem 0 0;}
-    .photo{margin:1.6rem 0;border:1px solid rgba(74,143,214,.55);box-shadow:0 0 14px rgba(74,143,214,.3);background:var(--black);}
-    .photo.pink{border-color:rgba(255,31,143,.55);box-shadow:0 0 14px rgba(255,31,143,.3);}
-    .photo img{width:100%;height:340px;object-fit:cover;display:block;}
-    .photo figcaption{font-size:.85rem;color:var(--muted);padding:.55rem .9rem;}
-    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.6rem 0;}
-    .photo-pair .photo{margin:0;}
-    .photo-pair .photo img{height:240px;}
-    @media (max-width:575px){.photo img{height:230px;}.photo-pair{grid-template-columns:1fr;}}
-    .cost-table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:1rem;background:var(--black);}
-    .cost-table th{font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:.82rem;letter-spacing:1px;color:var(--yellow);border-bottom:2px solid var(--pink);padding:.7rem .8rem;text-align:left;}
-    .cost-table td{border-bottom:1px solid #2d2d2d;padding:.65rem .8rem;vertical-align:top;}
-    .cost-table td:not(:first-child),.cost-table th:not(:first-child){text-align:right;white-space:nowrap;}
-    .cost-table tr.total td{font-weight:600;color:#fff;border-top:2px solid var(--blue);}
-    .table-wrap{overflow-x:auto;}
-    .sidebar{background:var(--black);border:1px solid #2d2d2d;padding:1.6rem;position:sticky;top:1.2rem;}
-    .sidebar h4{font-size:1.5rem;color:#fff;margin-bottom:1rem;}
-    .side-block{border-top:1px solid #2d2d2d;margin-top:1.4rem;padding-top:1.4rem;font-size:.98rem;}
-    .side-block:first-of-type{border-top:none;margin-top:0;padding-top:0;}
+    .content-section h3{color:var(--blue-dark);font-size:1.2rem;margin:1.8rem 0 .6rem;}
+    .content-section a,.hero a{color:var(--sky-dark);font-weight:600;text-decoration:none;border:none;}
+    .content-section a:hover,.hero a:hover{color:var(--sky-mid);text-decoration:underline;}
+    .biz{font-weight:700;color:var(--heading);}
+    .lead-line{margin-bottom:.6rem;}
+    .note{font-size:1rem;color:var(--muted);font-style:italic;margin:1.2rem 0 0;}
+
+    /* ---------- Inline photos ---------- */
+    .photo{margin:1.8rem 0;}
+    .photo img{width:100%;height:340px;object-fit:cover;display:block;border-radius:6px;}
+    .photo figcaption{font-size:.88rem;color:var(--muted);padding:.55rem 0 0;}
+    @media (max-width:575px){.photo img{height:230px;}}
+
+    /* ---------- Featured picks ---------- */
+    .feature{margin:2rem 0 2.6rem;}
+    .feature .img-col img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;border-radius:6px;}
+    .feature .body{padding:1.2rem 0 0;}
+    @media (min-width:768px){.feature .body{padding:0 0 0 1.8rem;}}
+    .feature h3{color:var(--heading);font-size:1.7rem;margin:0 0 .3rem;}
+    .feature .sub{font-weight:400;text-transform:uppercase;font-size:1.05rem;letter-spacing:1px;margin-bottom:.8rem;color:var(--blue-dark);}
+    .feature ul{list-style:none;padding:0;margin:0 0 1.3rem;}
+    .feature li{font-size:1rem;padding:.2rem 0 .2rem 1.2rem;position:relative;}
+    .feature li::before{content:"";position:absolute;left:0;top:.8rem;width:6px;height:6px;border-radius:50%;background:var(--sky-mid);}
+    .btn-yellow{background:var(--yellow);color:#111 !important;border-radius:50px;padding:.7rem 2.2rem;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;border:none !important;text-decoration:none !important;display:inline-block;}
+    .btn-yellow:hover{background:#ffe94d;}
+    .price{color:var(--heading);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.05rem;}
+
+    /* ---------- Sidebar ---------- */
+    .sidebar{padding:1rem 0 0;position:sticky;top:1.2rem;}
+    .sidebar h4{font-size:1.4rem;color:var(--heading);margin-bottom:1rem;}
+    .tag{display:inline-block;background:#eef4fb;color:var(--blue-dark);font-size:.88rem;font-weight:600;padding:.35rem .8rem;margin:0 .35rem .5rem 0;text-decoration:none;border-radius:50px;}
+    .tag:hover{background:var(--sky);color:var(--navy);}
+    .side-block{margin-top:2.2rem;font-size:.98rem;}
     .side-block p{margin-bottom:.7rem;}
-    .side-block a{color:var(--blue-light);text-decoration:none;}
-    .side-block a:hover{color:var(--pink);}
-    .side-block a.current{color:var(--pink);}
+    .side-block a{color:var(--blue-dark);text-decoration:none;font-weight:600;}
+    .side-block a:hover{color:var(--sky-dark);}
+
+    /* ---------- Itinerary ---------- */
+    .day{margin-bottom:1.5rem;}
+    .day .label{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;color:var(--blue-dark);font-size:1rem;margin-bottom:.2rem;}
+
+    /* ---------- Closing ---------- */
     .closing{padding:2.6rem 0 3.5rem;}
-    footer{background:var(--black);padding:3rem 0 0;}
-    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:#fff;margin-bottom:1rem;}
+
+    /* ---------- Footer ---------- */
+    footer{background:var(--sky);color:var(--navy);padding:3rem 0 0;}
+    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:var(--navy);margin-bottom:1rem;}
     footer ul{list-style:none;padding:0;margin:0;}
     footer li{margin-bottom:.45rem;}
-    footer li a{color:#fff;text-decoration:none;font-weight:300;}
-    footer li a:hover{color:var(--pink);}
-    footer .contact-pink{color:var(--pink);}
-    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:#fff !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
-    .footer-bottom{border-top:1px solid #444;margin-top:2.5rem;padding:.9rem 0;text-align:center;font-size:.98rem;}
+    footer li a{color:var(--navy);text-decoration:none;font-weight:300;}
+    footer li a:hover{color:var(--sky-dark);text-decoration:underline;}
+    footer .contact-tag{color:var(--navy);font-weight:600;}
+    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:var(--navy) !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
+    .footer-bottom{background:var(--sky-dark);color:#fff;margin-top:2.5rem;padding:.9rem 0 1.2rem;text-align:center;font-size:.98rem;}
+
+    /* ---------- Blog page extras ---------- */
+    .crumbs{font-size:.85rem;color:var(--muted);text-align:center;margin-top:1.6rem;}
+    .crumbs a{color:var(--sky-dark);text-decoration:none;font-weight:600;}
+    .hero h1{margin:.8rem 0 .6rem;}
+    .hero .kicker{color:var(--black);}
+    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.8rem 0;}
+    .photo-pair .photo{margin:0;}
+    .photo-pair .photo img{height:240px;}
+    @media (max-width:575px){.photo-pair{grid-template-columns:1fr;}}
+    .table-wrap{overflow-x:auto;}
+    .cost-table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:1rem;}
+    .cost-table th{font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:.82rem;letter-spacing:1px;color:var(--navy);background:#eef6fd;padding:.7rem .8rem;text-align:left;}
+    .cost-table td{padding:.65rem .8rem;vertical-align:top;}
+    .cost-table tr:nth-child(even) td{background:#f7fafd;}
+    .cost-table td:not(:first-child),.cost-table th:not(:first-child){text-align:right;white-space:nowrap;}
+    .cost-table tr.total td{font-weight:700;color:var(--navy);background:#eef6fd;}
+    .side-block:first-of-type{margin-top:0;}
+    .side-block a.current{color:var(--sky-mid);}
   </style>
 </head>
 <body id="top">
@@ -118,12 +174,13 @@
             <li class="nav-item"><a class="nav-link" href="../index.html#dinner">Dinner</a></li>
             <li class="nav-item"><a class="nav-link" href="../index.html#late-night">Late Night</a></li>
             <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Planning Guides</a>
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Planning Guides</a>
               <ul class="dropdown-menu">
                 <li><a class="dropdown-item" href="best-resturants-in-charleston.html">Best Restaurants</a></li>
                 <li><a class="dropdown-item" href="charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
-                <li><a class="dropdown-item" href="folly-beach-trip.html">Folly Beach Trip</a></li>
-                <li><a class="dropdown-item" href="isle-of-palms-trip.html">Isle of Palms Trip</a></li>
+                <li><a class="dropdown-item" href="isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a></li>
+                <li><a class="dropdown-item" href="charleston-yoga-pilates.html">Beach Yoga &amp; Pilates</a></li>
+                <li><a class="dropdown-item" href="charleston-at-night.html">Charleston at Night</a></li>
                 <li><a class="dropdown-item" href="downtown-charleston-sc-parking.html">Downtown Parking</a></li>
                 <li><a class="dropdown-item" href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
                 <li><a class="dropdown-item" href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
@@ -139,9 +196,6 @@
   </header>
 
   <div class="page-wrap">
-    <span class="shape ci" style="top:650px;right:4%;"></span>
-    <span class="shape sq" style="top:1700px;right:7%;"></span>
-    <span class="shape ci" style="top:2700px;left:2%;"></span>
 
     <section class="hero">
       <div class="container">
@@ -170,7 +224,7 @@
             <h2>Work Down the Creek</h2>
             <div class="time-tag"><i class="fa-solid fa-person-walking"></i>Deck to deck</div>
             <p><span class="biz">Shem Creek Bar &amp; Grill</span> at 508 Mill Street is the old-school seafood spot with a dock bar and oyster bar over the water, and its happy hour is a local favorite. Next door at 504 Mill, <span class="biz">Mill Street Tavern</span> has a rooftop with views of the creek and the Ravenel Bridge. <span class="biz">Water's Edge</span> is the dressier dinner, with a casual downstairs bar and windows where you can watch the boats unload.</p>
-            <figure class="photo pink">
+            <figure class="photo">
               <img src="img/shem-creek-boats.png" alt="Shrimp boats docked on Shem Creek" loading="lazy" onerror="this.closest('figure').style.display='none'">
               <figcaption>The shrimp boats still work the creek.</figcaption>
             </figure>
@@ -179,13 +233,13 @@
           <section class="content-section" id="before">
             <h2>Paddle In Before the Drinks</h2>
             <div class="time-tag"><i class="fa-solid fa-sailboat"></i>Afternoon on the water</div>
-            <p>For an afternoon before the decks, <a href="https://coastalexpeditions.com/shem-creek/" target="_blank" rel="noopener">Coastal Expeditions</a> runs guided paddles out of Shem Creek. Our <a href="charleston-boat-charters.html">boat charter guide</a> covers bigger boats in the harbor.</p>
+            <p>For an afternoon before the decks, <a href="https://coastalexpeditions.com/shem-creek/" target="_blank" rel="noopener">Coastal Expeditions</a> runs guided paddles out of Shem Creek. The bigger party boats in the harbor are on our <a href="../index.html">charleston bachelorette activities</a> page.</p>
 
           </section>
           <section class="content-section" id="tips">
             <h2>Getting There and Back</h2>
             <div class="time-tag"><i class="fa-solid fa-car"></i>Plan the ride</div>
-            <p>Parking on the creek is tight on weekends, so rideshare over the bridge and back. For dinner after the sunset, Page's Okra Grill is nearby, and our <a href="best-resturants-in-charleston.html">big-group restaurant guide</a> covers downtown options. If the night keeps going, head back to the <a href="rooftop-bars-in-charleston.html">rooftop bars</a> or <a href="upper-king-street-bars.html">Upper King</a>.</p>
+            <p>Parking on the creek is tight on weekends, so rideshare over the bridge and back. For dinner after the sunset, Page's Okra Grill is nearby, and our <a href="best-resturants-in-charleston.html">big-group restaurant guide</a> covers downtown options. If the night keeps going, head back downtown for a rooftop on <a href="upper-king-street-bars.html">Upper King</a>.</p>
 
           </section>
 
@@ -198,7 +252,7 @@
               <p><strong>Sunset:</strong> Red's Ice House</p>
               <p><strong>Oysters:</strong> NICO</p>
               <p><strong>Rooftop:</strong> Mill Street Tavern</p>
-              <p><strong>Dock bar:</strong> Shem Creek Bar & Grill</p>
+              <p><strong>Dock bar:</strong> Shem Creek Bar &amp; Grill</p>
             </div>
             <div class="side-block">
               <h4>Plan the Day</h4>
@@ -210,10 +264,9 @@
             </div>
             <div class="side-block">
               <h4>More Guides</h4>
-              <p><a href="rooftop-bars-in-charleston.html">Rooftop Bars</a></p>
               <p><a href="upper-king-street-bars.html">Upper King Street</a></p>
-              <p><a href="charleston-boat-charters.html">Boat Charters</a></p>
               <p><a href="charleston-at-night.html">Charleston at Night</a></p>
+              <p><a href="charleston-yoga-pilates.html">Beach Yoga &amp; Pilates</a></p>
               <p><a href="king-street-shopping.html">King Street Shopping</a></p>
               <p><a href="shem-creek-bars.html" class="current">Shem Creek Bars</a></p>
               <p><a href="best-resturants-in-charleston.html">Best Restaurants</a></p>
@@ -252,16 +305,25 @@
           </ul>
         </div>
         <div class="col-6 col-md-3">
-          <h5>Planning</h5>
+          <h5>The Day</h5>
+          <ul>
+            <li><a href="../index.html#mornings">Mornings</a></li>
+            <li><a href="../index.html#afternoons">Afternoons</a></li>
+            <li><a href="../index.html#sunset">Sunset</a></li>
+            <li><a href="../index.html#dinner">Dinner</a></li>
+            <li><a href="../index.html#late-night">Late Night</a></li>
+            <li><a href="../index.html#itinerary">3-Day Plan</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          
+          <h5 class="mt-4">Planning</h5>
           <ul>
             <li><a href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
             <li><a href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
             <li><a href="charleston-bachelorette-house-rentals.html">Group Rentals</a></li>
-            <li><a href="../index.html#itinerary">3-Day Plan</a></li>
           </ul>
-        </div>
-        <div class="col-md-3">
-                    <p class="contact-pink mt-3 mb-0">Charleston, SC</p>
+          <p class="contact-tag mt-3 mb-0">Charleston, SC</p>
         </div>
         <div class="col-md-3 text-md-end">
           <a href="../index.html" class="neon-logo lg" aria-label="Back to home">
@@ -269,7 +331,7 @@
             <span class="bottom">Bach Days</span>
           </a>
           <div class="socials mt-4">
-            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#ffffff" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
+            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#12355b" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
           </div>
         </div>
       </div>

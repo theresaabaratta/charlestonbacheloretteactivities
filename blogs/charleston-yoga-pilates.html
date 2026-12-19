@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaches Near Charleston for Bachelorette Yoga &amp; Pilates | Charleston Bach Days</title>
+  <meta name="description" content="Private bachelorette beach yoga and Pilates near Charleston, SC: Folly Beach, Isle of Palms, Breach Inlet and Kiawah, plus paddleboard yoga and reformer studios for groups.">
+  <link rel="canonical" href="https://charlestonbacheloretteactivities.com/">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@300;400;600&family=Yellowtail&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --black:#000;
+      --blue:#4a8fd6;
+      --blue-dark:#2f6fb5;
+      --sky:#b9dcf7;
+      --sky-mid:#5aa9e6;
+      --sky-dark:#2f6fb5;
+      --navy:#12355b;
+      --yellow:#f8de22;
+      --text:#2a2a2a;
+      --heading:#111;
+      --muted:#6b6b6b;
+    }
+    html{scroll-behavior:smooth;}
+    body{background:var(--bg);color:var(--text);font-family:'Open Sans',sans-serif;font-weight:400;font-size:1.12rem;line-height:1.75;overflow-x:hidden;}
+    h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:-.5px;line-height:1.1;}
+    p{margin-bottom:1.1rem;}
+    strong{font-weight:700;color:var(--heading);}
+
+    /* ---------- Neon wordmark ---------- */
+    .neon-logo{font-family:'Yellowtail',cursive;line-height:.85;text-decoration:none;display:inline-block;transform:rotate(-6deg);}
+    .neon-logo .top{display:block;color:var(--navy);font-size:2.1rem;}
+    .neon-logo .bottom{display:block;color:#fff;text-shadow:0 1px 4px rgba(18,53,91,.35);font-size:1.8rem;margin-left:1.2rem;}
+    .neon-logo.lg .top{font-size:3.4rem;}
+    .neon-logo.lg .bottom{font-size:2.9rem;margin-left:2rem;}
+
+    /* ---------- Header ---------- */
+    .topbar{background:var(--sky);padding:1.1rem 0;}
+    .topbar .plan-link{color:var(--navy);font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;font-size:1rem;}
+    .topbar .plan-link i{margin-right:.45rem;}
+    .mainnav{background:var(--sky-dark);}
+    .mainnav .nav-link{color:#fff;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.92rem;letter-spacing:-.2px;padding:.95rem .7rem !important;}
+    .mainnav .nav-link:hover,.mainnav .nav-link.active{color:var(--sky);}
+    .mainnav .dropdown-menu{background:#fff;border:none;border-radius:0;box-shadow:0 8px 24px rgba(0,0,0,.12);}
+    .mainnav .dropdown-item{color:var(--text);font-size:.95rem;}
+    .mainnav .dropdown-item:hover{background:var(--sky);color:var(--navy);}
+    .mainnav .navbar-toggler{border:none;}
+    .mainnav .navbar-toggler-icon{filter:invert(1);}
+
+    .page-wrap{position:relative;}
+
+    /* ---------- Hero ---------- */
+    .hero h1{color:var(--sky-mid);font-size:clamp(2rem,5vw,3.6rem);text-align:center;margin:2.8rem 0 .6rem;}
+    .hero .kicker{text-align:center;text-transform:uppercase;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--black);font-size:.95rem;letter-spacing:1px;margin-bottom:1.4rem;}
+    .hero p{font-size:1.2rem;}
+    .clock-strip{display:flex;flex-wrap:wrap;justify-content:center;gap:1.6rem;margin:1.6rem 0 .4rem;}
+    .clock-strip a{color:var(--heading);text-decoration:none;border:none;font-family:'Montserrat',sans-serif;font-weight:600;text-transform:uppercase;font-size:.85rem;}
+    .clock-strip a i{color:var(--sky-mid);margin-right:.35rem;}
+    .clock-strip a:hover{color:var(--sky-dark);}
+
+    /* ---------- Content ---------- */
+    main{position:relative;z-index:1;}
+    .content-section{padding-top:3rem;}
+    .content-section h2{color:var(--heading);font-size:clamp(1.55rem,3vw,2.3rem);margin-bottom:.3rem;}
+    .time-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--sky-dark);font-size:.85rem;letter-spacing:1px;margin-bottom:1rem;}
+    .time-tag i{margin-right:.4rem;}
+    .content-section h3{color:var(--blue-dark);font-size:1.2rem;margin:1.8rem 0 .6rem;}
+    .content-section a,.hero a{color:var(--sky-dark);font-weight:600;text-decoration:none;border:none;}
+    .content-section a:hover,.hero a:hover{color:var(--sky-mid);text-decoration:underline;}
+    .biz{font-weight:700;color:var(--heading);}
+    .lead-line{margin-bottom:.6rem;}
+    .note{font-size:1rem;color:var(--muted);font-style:italic;margin:1.2rem 0 0;}
+
+    /* ---------- Inline photos ---------- */
+    .photo{margin:1.8rem 0;}
+    .photo img{width:100%;height:340px;object-fit:cover;display:block;border-radius:6px;}
+    .photo figcaption{font-size:.88rem;color:var(--muted);padding:.55rem 0 0;}
+    @media (max-width:575px){.photo img{height:230px;}}
+
+    /* ---------- Featured picks ---------- */
+    .feature{margin:2rem 0 2.6rem;}
+    .feature .img-col img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;border-radius:6px;}
+    .feature .body{padding:1.2rem 0 0;}
+    @media (min-width:768px){.feature .body{padding:0 0 0 1.8rem;}}
+    .feature h3{color:var(--heading);font-size:1.7rem;margin:0 0 .3rem;}
+    .feature .sub{font-weight:400;text-transform:uppercase;font-size:1.05rem;letter-spacing:1px;margin-bottom:.8rem;color:var(--blue-dark);}
+    .feature ul{list-style:none;padding:0;margin:0 0 1.3rem;}
+    .feature li{font-size:1rem;padding:.2rem 0 .2rem 1.2rem;position:relative;}
+    .feature li::before{content:"";position:absolute;left:0;top:.8rem;width:6px;height:6px;border-radius:50%;background:var(--sky-mid);}
+    .btn-yellow{background:var(--yellow);color:#111 !important;border-radius:50px;padding:.7rem 2.2rem;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:2px;text-transform:uppercase;border:none !important;text-decoration:none !important;display:inline-block;}
+    .btn-yellow:hover{background:#ffe94d;}
+    .price{color:var(--heading);font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.05rem;}
+
+    /* ---------- Sidebar ---------- */
+    .sidebar{padding:1rem 0 0;position:sticky;top:1.2rem;}
+    .sidebar h4{font-size:1.4rem;color:var(--heading);margin-bottom:1rem;}
+    .tag{display:inline-block;background:#eef4fb;color:var(--blue-dark);font-size:.88rem;font-weight:600;padding:.35rem .8rem;margin:0 .35rem .5rem 0;text-decoration:none;border-radius:50px;}
+    .tag:hover{background:var(--sky);color:var(--navy);}
+    .side-block{margin-top:2.2rem;font-size:.98rem;}
+    .side-block p{margin-bottom:.7rem;}
+    .side-block a{color:var(--blue-dark);text-decoration:none;font-weight:600;}
+    .side-block a:hover{color:var(--sky-dark);}
+
+    /* ---------- Itinerary ---------- */
+    .day{margin-bottom:1.5rem;}
+    .day .label{font-family:'Montserrat',sans-serif;font-weight:800;text-transform:uppercase;color:var(--blue-dark);font-size:1rem;margin-bottom:.2rem;}
+
+    /* ---------- Closing ---------- */
+    .closing{padding:2.6rem 0 3.5rem;}
+
+    /* ---------- Footer ---------- */
+    footer{background:var(--sky);color:var(--navy);padding:3rem 0 0;}
+    footer h5{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.6rem;color:var(--navy);margin-bottom:1rem;}
+    footer ul{list-style:none;padding:0;margin:0;}
+    footer li{margin-bottom:.45rem;}
+    footer li a{color:var(--navy);text-decoration:none;font-weight:300;}
+    footer li a:hover{color:var(--sky-dark);text-decoration:underline;}
+    footer .contact-tag{color:var(--navy);font-weight:600;}
+    .socials a,.socials a:link,.socials a:visited,.socials a:hover,.socials a:focus{color:var(--navy) !important;display:inline-block;font-size:1.45rem;margin-left:1.1rem;text-decoration:none;}
+    .footer-bottom{background:var(--sky-dark);color:#fff;margin-top:2.5rem;padding:.9rem 0 1.2rem;text-align:center;font-size:.98rem;}
+
+    /* ---------- Blog page extras ---------- */
+    .crumbs{font-size:.85rem;color:var(--muted);text-align:center;margin-top:1.6rem;}
+    .crumbs a{color:var(--sky-dark);text-decoration:none;font-weight:600;}
+    .hero h1{margin:.8rem 0 .6rem;}
+    .hero .kicker{color:var(--black);}
+    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.8rem 0;}
+    .photo-pair .photo{margin:0;}
+    .photo-pair .photo img{height:240px;}
+    @media (max-width:575px){.photo-pair{grid-template-columns:1fr;}}
+    .table-wrap{overflow-x:auto;}
+    .cost-table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:1rem;}
+    .cost-table th{font-family:'Montserrat',sans-serif;text-transform:uppercase;font-size:.82rem;letter-spacing:1px;color:var(--navy);background:#eef6fd;padding:.7rem .8rem;text-align:left;}
+    .cost-table td{padding:.65rem .8rem;vertical-align:top;}
+    .cost-table tr:nth-child(even) td{background:#f7fafd;}
+    .cost-table td:not(:first-child),.cost-table th:not(:first-child){text-align:right;white-space:nowrap;}
+    .cost-table tr.total td{font-weight:700;color:var(--navy);background:#eef6fd;}
+    .side-block:first-of-type{margin-top:0;}
+    .side-block a.current{color:var(--sky-mid);}
+    .side-block .hood{display:block;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;font-weight:400;}
+    .spot-tag{font-family:'Montserrat',sans-serif;font-weight:700;text-transform:uppercase;color:var(--sky-dark);font-size:.85rem;letter-spacing:.8px;margin-bottom:.8rem;}
+    .order-this{font-style:italic;color:var(--navy);background:#f4f8fc;border-radius:6px;padding:.8rem 1rem;margin:1rem 0 0;}
+    .order-this strong{font-style:normal;color:var(--sky-dark);text-transform:uppercase;font-size:.85rem;letter-spacing:.5px;margin-right:.4rem;}
+    .hero-banner{margin:1.8rem 0 .4rem;}
+    .hero-banner img{width:100%;height:420px;object-fit:cover;display:block;border-radius:6px;}
+    @media (max-width:575px){.hero-banner img{height:240px;}}
+    .rules{margin-top:.4rem;}
+  </style>
+</head>
+<body id="top">
+
+  <!-- Header -->
+  <header>
+    <div class="topbar">
+      <div class="container d-flex justify-content-between align-items-center">
+        <a href="../index.html" class="neon-logo" aria-label="Charleston Bachelorette Activities home">
+          <span class="top">Charleston</span>
+          <span class="bottom">Bach Days</span>
+        </a>
+        <a href="../contact.html" class="plan-link"><i class="fa-solid fa-location-dot"></i> Charleston, SC <span class="d-none d-sm-inline ms-3"><i class="fa-solid fa-envelope"></i>Send Us a Tip</span></a>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg mainnav">
+      <div class="container">
+        <button class="navbar-toggler ms-auto my-2" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#mornings">Mornings</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#afternoons">Afternoons</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#sunset">Sunset</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#dinner">Dinner</a></li>
+            <li class="nav-item"><a class="nav-link" href="../index.html#late-night">Late Night</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Planning Guides</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="best-resturants-in-charleston.html">Best Restaurants</a></li>
+                <li><a class="dropdown-item" href="charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
+                <li><a class="dropdown-item" href="isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a></li>
+                <li><a class="dropdown-item" href="charleston-yoga-pilates.html">Beach Yoga &amp; Pilates</a></li>
+                <li><a class="dropdown-item" href="charleston-at-night.html">Charleston at Night</a></li>
+                <li><a class="dropdown-item" href="downtown-charleston-sc-parking.html">Downtown Parking</a></li>
+                <li><a class="dropdown-item" href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
+                <li><a class="dropdown-item" href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
+                <li><a class="dropdown-item" href="charleston-bachelorette-house-rentals.html">Group House Rentals</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-wrap">
+    <section class="hero">
+      <div class="container">
+        <h1>Bachelorette Beach Yoga and Pilates Near Charleston</h1>
+        <div class="kicker">Mats on the sand before the party starts</div>
+        <p>A private class on the beach is the easiest way to start a bach weekend slow. The instructor brings the mats, picks a spot, and tailors the class to a group where half have never done a sun salutation. Here's where to roll out near Charleston, SC, and who to book. For the rest of the weekend, see our full list of <a href="../index.html">charleston bachelorette activities</a>.</p>
+      </div>
+    </section>
+
+    <main class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+
+          <section class="content-section">
+            <h2>Folly Beach for a Sunrise Class</h2>
+            <div class="time-tag"><i class="fa-solid fa-sun"></i>The laid-back pick</div>
+            <p>Folly is where most bachelorette yoga in Charleston happens (torn between islands? see <a href="isle-of-palms-vs-folly-beach.html">Folly Beach vs Isle of Palms</a>), and the groups that book it tend to be staying on the island already. <a href="https://www.serenitytreeyoga.com/" target="_blank" rel="noopener">Serenity Tree Yoga</a> is the local name to know. The owner, Melora, and her team run private bachelorette sessions on the sand, and they also teach weekly donation-based beach classes on Folly if your group would rather drop in than book. They don't keep their own studio, so every class is outdoors.</p>
+            <p><span class="biz">Bad Girls Yoga</span> started in Charleston and is built around bachelorettes. Its Namaste then Ros&eacute; class is a private 60-minute yoga or Pilates session that finishes with a ros&eacute; toast to the bride, with mats, aromatherapy and a custom playlist included. They teach on Folly, Sullivan's Island, Isle of Palms and Kiawah, or at your rental. Folly's beach is dry, so if you book the beach, save the toast for the porch afterward.</p>
+
+            <figure class="photo">
+              <img src="../img/beach-yoga.jpg" alt="Bachelorette group doing beach yoga at sunrise near Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
+              <figcaption>Morning light, soft sand, nobody in a rush.</figcaption>
+            </figure>
+          </section>
+
+          <section class="content-section">
+            <h2>Isle of Palms and Breach Inlet</h2>
+            <div class="time-tag"><i class="fa-solid fa-water"></i>Quieter sand, sunset classes</div>
+            <p>Breach Inlet, where Isle of Palms meets Sullivan's Island, is a favorite spot for beach yoga. Serenity Tree teaches its weekly classes there as well as on Folly, so it's an easy place for a private group session if you're staying on Isle of Palms or in Mount Pleasant. In summer, the City of Isle of Palms recreation department has also run a free Tuesday morning beach class at the 25th Avenue access. Check <a href="https://www.iop.net/" target="_blank" rel="noopener">iop.net</a> for the current schedule.</p>
+            <p>Staying at the resort? <a href="https://www.wilddunesresort.com/wellness/classes-experiences" target="_blank" rel="noopener">Wild Dunes</a> runs its own wellness classes on property, which saves the group a drive. Farther south, <a href="https://kiawahresort.com/series/yoga-on-the-beach/" target="_blank" rel="noopener">Kiawah Island Golf Resort</a> holds morning yoga on the beach, a good fit if the bride wants the quietest sand around.</p>
+          </section>
+
+          <section class="content-section">
+            <h2>Pilates for the Group</h2>
+            <div class="time-tag"><i class="fa-solid fa-dumbbell"></i>On the sand or in a studio</div>
+            <p>Pilates has caught up with yoga as a bachelorette class. Bad Girls Yoga will swap the yoga for mat Pilates in the same ros&eacute;-toast format, and <span class="biz">Radiate Wellness</span> brings pop-up private Pilates to a rental, a backyard or the beach.</p>
+            <p>For reformer machines, you'll need a studio. <span class="biz">Momentum Movement Studios</span> is a boutique studio near Hampton Park that books private group classes: up to six on the reformers, or up to fifteen for mat. <span class="biz">Barre South</span> blends ballet, Pilates and yoga, and hosts private bachelorette classes at its downtown studio on Westedge Street and its Mount Pleasant studio on Coleman Boulevard.</p>
+          </section>
+
+          <section class="content-section">
+            <h2>Yoga on the Water</h2>
+            <div class="time-tag"><i class="fa-solid fa-person-swimming"></i>For the group that wants a challenge</div>
+            <p><a href="https://charlestonsupsafaris.com/" target="_blank" rel="noopener">Charleston SUP Safaris</a> teaches paddleboard yoga on the calm Folly River. Boards are anchored so nobody drifts off with the tide, and the class is beginner-friendly. They also handle bachelorette groups and large parties. Expect a few people to fall in, which is half the fun. Book it on a warm day and pack a dry change of clothes.</p>
+
+            <figure class="photo">
+              <img src="../img/sup-yoga.jpg" alt="Paddleboard yoga on the Folly River near Charleston" loading="lazy" onerror="this.closest('figure').style.display='none'">
+              <figcaption>Downward dog, now with dolphins.</figcaption>
+            </figure>
+          </section>
+
+          <section class="content-section">
+            <h2>Before You Book</h2>
+            <div class="time-tag"><i class="fa-solid fa-clipboard-check"></i>A few local notes</div>
+            <p>Book the class for the morning after the first night, not the morning after the big one. Early slots beat the heat from May through September, and the beach is emptiest before 9am. Most instructors provide mats, but ask about towels. Outdoor classes depend on the weather, so ask what happens if it rains, since some instructors will move the class inside to your rental.</p>
+            <p class="note">Folly Beach and Isle of Palms don't allow alcohol on the beach, so keep any toast at the rental. Planning the rest of the trip? See what a <a href="charleston-bachelorette-party-cost.html">Charleston bachelorette party costs</a>, or go back to the <a href="../index.html">charleston bachelorette activities</a> homepage.</p>
+          </section>
+
+        </div>
+      </div>
+    </main>
+    <div class="closing"></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3">
+          <h5>Guide</h5>
+          <ul>
+            <li><a href="../about.html">About</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+            <li><a href="best-resturants-in-charleston.html">Restaurants</a></li>
+            <li><a href="charleston-hidden-secrets-eats.html">Hidden Eats</a></li>
+            <li><a href="downtown-charleston-sc-parking.html">Parking</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          <h5>The Day</h5>
+          <ul>
+            <li><a href="../index.html#mornings">Mornings</a></li>
+            <li><a href="../index.html#afternoons">Afternoons</a></li>
+            <li><a href="../index.html#sunset">Sunset</a></li>
+            <li><a href="../index.html#dinner">Dinner</a></li>
+            <li><a href="../index.html#late-night">Late Night</a></li>
+            <li><a href="../index.html#itinerary">3-Day Plan</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3">
+          
+          <h5 class="mt-4">Planning</h5>
+          <ul>
+            <li><a href="why-charleston-for-a-bachelorette.html">Why Charleston</a></li>
+            <li><a href="charleston-bachelorette-party-cost.html">What It Costs</a></li>
+            <li><a href="charleston-bachelorette-house-rentals.html">Group Rentals</a></li>
+          </ul>
+          <p class="contact-tag mt-3 mb-0">Charleston, SC</p>
+        </div>
+        <div class="col-md-3 text-md-end">
+          <a href="../index.html" class="neon-logo lg" aria-label="Back to home">
+            <span class="top">Charleston</span>
+            <span class="bottom">Bach Days</span>
+          </a>
+          <div class="socials mt-4">
+            <a href="https://www.tiktok.com/@charlestonbachactivities" target="_blank" rel="noopener" aria-label="TikTok"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" width="22" height="24" fill="#12355b" aria-hidden="true" style="vertical-align:-3px;"><path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3V349.4A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2A122.2 122.2 0 0 0 381 102.4a121.4 121.4 0 0 0 67 20.1z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Charleston Bachelorette Activities &middot; Independent and locally written &middot; <a href="#top" style="color:#fff;">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
