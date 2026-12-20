@@ -223,12 +223,15 @@
               <h2>Send a Message</h2>
               <!--
                 FORMSUBMIT SETUP
-                1. Submissions go to the address in the form action below.
-                2. The FIRST time someone submits this form, FormSubmit emails that address
-                   a one-time confirmation link before it starts delivering mail.
-                3. _next sends people back here with ?sent=true, which shows the thank-you note above.
+                1. The action uses a fresh "+" alias so FormSubmit treats it as a brand-new address.
+                   Mail to seeoverur+cbachactivities@gmail.com still lands in the seeoverur@gmail.com inbox.
+                2. Upload this page, submit the form once yourself, then click the confirmation link
+                   FormSubmit emails you. The email after that contains your random string.
+                3. Replace the email in the action with the string:
+                   action="https://formsubmit.co/YOUR_RANDOM_STRING"
+                4. _next sends people back here with ?sent=true, which shows the thank-you note above.
               -->
-              <form action="https://formsubmit.co/seeoverur@gmail.com" method="POST">
+              <form action="https://formsubmit.co/seeoverur+cbachactivities@gmail.com" method="POST">
 
                 <!-- Hidden config fields -->
                 <input type="hidden" name="_subject" value="New message from the Charleston Bachelorette Guide site">
